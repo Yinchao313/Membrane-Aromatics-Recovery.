@@ -1,0 +1,5 @@
+timestamp,product_t,membrane_power_kwh,distillation_power_kwh,steam_t,recovery_pct
+2026-07-26 00:00,2.0,10,16,0.45,82
+2026-07-26 06:00,2.2,11,17,0.48,83
+2026-07-26 12:00,2.4,12,18,0.51,84
+2026-07-26 18:00,2.1,10,16,0.46,82
