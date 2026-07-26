@@ -29,3 +29,14 @@ python module4_lifetime/lifetime_prediction/train_model.py --input module4_lifet
 ## 安全边界
 
 这是通用示例和控制软件骨架，不替代工艺包、SIL评估、PLC安全程序或现场调试。模拟模式是默认入口，真实写入必须显式关闭 `simulation` 并完成联锁验证。
+## Project Status
+
+This project is currently at pilot validation stage. No commercial sales or investment have been received.
+
+## Competition
+
+Entry for 2026 China-U.S. Youth Maker Competition
+
+## License
+
+MIT License
