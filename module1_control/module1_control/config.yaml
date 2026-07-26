@@ -1,0 +1,33 @@
+plc:
+  # 文档保留地址，仅用于示例；现场部署前通过配置替换为实际PLC地址。
+  host: 192.0.2.10
+  port: 502
+  unit_id: 1
+  timeout_s: 2
+  simulation: true
+control:
+  target_concentration_factor: 3.5
+  cycle_s: 1.0
+  valve_min_pct: 0.0
+  valve_max_pct: 100.0
+  pid: {kp: 18.0, ki: 0.8, kd: 0.2, integral_limit: 40.0}
+limits:
+  membrane_dp_alarm_mpa: 0.30
+  membrane_dp_trip_mpa: 0.35
+  feed_flow_min_m3h: 0.10
+  retentate_flow_min_m3h: 0.03
+  tower_temperature_high_c: 110.0
+  tower_level_high_pct: 90.0
+  sensor_stale_s: 5.0
+registers:
+  membrane_inlet_pressure: {address: 0, type: float32, scale: 1.0}
+  membrane_outlet_pressure: {address: 2, type: float32, scale: 1.0}
+  feed_flow: {address: 4, type: float32, scale: 1.0}
+  retentate_flow: {address: 6, type: float32, scale: 1.0}
+  tower_temperature: {address: 8, type: float32, scale: 1.0}
+  tower_level: {address: 10, type: float32, scale: 1.0}
+outputs:
+  distillation_valve_pct: {address: 20}
+  feed_pump_hz: {address: 21}
+  bypass_valve: {address: 22}
+  alarm_code: {address: 23}
